@@ -8,11 +8,14 @@ public:
 
             temp += words[i];
 
-            if (temp == s)
+            if (temp == s){
                 return true;
+            }
+                
 
-            if (temp.size() > s.size())
+            if (temp.size() > s.size()){
                 return false;
+            }
         }
 
         return false;
