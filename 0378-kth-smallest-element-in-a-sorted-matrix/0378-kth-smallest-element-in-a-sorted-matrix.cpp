@@ -1,4 +1,3 @@
-
 class Solution {
 public:
     int kthSmallest(vector<vector<int>>& matrix, int k) {
@@ -38,6 +37,7 @@ public:
         return low;
     }
 };
+
 
 
 // Synced seamlessly with LeetHub Pro
