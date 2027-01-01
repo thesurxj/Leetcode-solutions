@@ -23,8 +23,6 @@ public:
             else{
                 high=guess-1;
             }
-
-
         }
         return false;
     }
